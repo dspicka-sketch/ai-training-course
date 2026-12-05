@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+/* Brand tokens. Change these (and the fonts in (site)/layout.tsx) to restyle the whole site. */
+@theme {
+  --color-paper: #fafaf8;
+  --color-sand: #f1eee8;
+  --color-line: #e3dfd6;
+  --color-ink: #1f1d1a;
+  --color-muted: #625d55;
+  --color-field: #8a857c;
+  --color-brand: #2f4a43;
+  --color-brand-deep: #233832;
+  --color-on-brand: #f4f1ea;
+  --color-on-brand-muted: #c9d3ce;
+  --color-accent: #9a5220;
+  --color-highlight: #e0913a;
+  --font-display: var(--font-newsreader), "Georgia", "Times New Roman", serif;
+  --font-body: var(--font-figtree), system-ui, -apple-system, sans-serif;
+
+  /* Slightly larger type scale for reading on phones. */
+  --text-xs: 0.875rem;
+  --text-xs--line-height: 1.4;
+  --text-sm: 1rem;
+  --text-sm--line-height: 1.6;
+  --text-base: 1.0625rem;
+  --text-base--line-height: 1.55;
+  --text-lg: 1.1875rem;
+  --text-lg--line-height: 1.5;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+@layer components {
+  /* One page width and side gutter for every section. */
+  .wrap {
+    @apply mx-auto w-full max-w-[1180px] px-5 md:px-10;
+  }
+  .btn-primary {
+    @apply inline-flex min-h-[50px] items-center justify-center gap-2 rounded-full text-center leading-tight px-7 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-highlight bg-brand text-on-brand hover:bg-brand-deep;
+  }
+  .btn-light {
+    @apply inline-flex min-h-[50px] items-center justify-center gap-2 rounded-full text-center leading-tight px-7 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-highlight bg-on-brand text-brand hover:bg-white;
+  }
+  .btn-outline {
+    @apply inline-flex min-h-[50px] items-center justify-center gap-2 rounded-full text-center leading-tight px-7 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-highlight border-[1.5px] border-brand text-brand hover:bg-brand/5;
+  }
+  .eyebrow {
+    @apply text-[0.75rem] font-medium uppercase tracking-[0.14em] text-muted;
+  }
+  .h-page {
+    @apply font-display font-normal text-balance text-ink text-[clamp(2.875rem,5.6vw,4.75rem)] leading-[1.02] tracking-[-0.02em];
+  }
+  .h-section {
+    @apply font-display font-normal tracking-[-0.015em] text-balance text-ink text-[clamp(2.25rem,4.6vw,3.75rem)] leading-[1.05];
+  }
+  .lead {
+    @apply max-w-[30em] text-lg text-muted;
+  }
+  .more-link {
+    @apply inline-flex items-center gap-2 border-b-[1.5px] border-highlight pt-3 pb-2.5 font-semibold text-ink hover:text-brand;
+  }
+  .photo-round {
+    @apply rounded-[1.5rem] md:rounded-[2rem];
+  }
+  .focus-ring {
+    @apply rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-highlight;
+  }
+}

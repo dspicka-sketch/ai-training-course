@@ -1,0 +1,22 @@
+{
+  "seo": {
+    "title": "The course",
+    "description": "What the course covers: prompting that works, AI for everyday work, and using AI safely."
+  },
+  "title": "What you'll *learn.*",
+  "intro": "Three practical areas, taught with exercises you do yourself. [Get in touch](/contact) to ask about anything else.",
+  "items": [
+    {
+      "title": "Prompting that works",
+      "text": "How to ask an AI tool for what you want and get a useful answer without endless retries. You practise on your own tasks."
+    },
+    {
+      "title": "AI for everyday work",
+      "text": "Writing, research, summaries, spreadsheets and planning, done faster with AI and checked by you."
+    },
+    {
+      "title": "Using AI safely",
+      "text": "What not to paste into an AI tool, how to check its answers, and when to leave it out."
+    }
+  ]
+}
