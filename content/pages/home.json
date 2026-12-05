@@ -1,13 +1,13 @@
 {
   "seo": {
-    "title": "AI Training Course: learn to use AI at work",
-    "description": "A hands-on online course that teaches you to use AI tools with confidence, from your first prompt to workflows you use every day."
+    "title": "AI Training Course: Introduction to ethical AI",
+    "description": "An inperson introduction to ethical AI. Learn about bias, privacy, honesty and responsible use, with hands-on practice you can apply right away."
   },
   "hero": {
-    "title": "Learn to use AI *to get real work done.*",
-    "intro": "A hands-on course for people who want practical skills, not hype.",
-    "image": "/media/site/home/hero/placeholder.jpg",
-    "imageAlt": "[Describe the photo]"
+    "title": "An introduction to *ethical AI.*",
+    "intro": "Learn to spot bias, protect privacy and use AI responsibly.",
+    "image": "/media/site/home/hero/hero/image.png",
+    "imageAlt": "An introduction to *ethical AI.*"
   },
   "services": [
     {
@@ -24,10 +24,10 @@
     }
   ],
   "about": {
-    "title": "Taught by *[instructor name].*",
-    "text": "[Two or three sentences about the instructor and why they teach this.] [Read the story](/about)",
-    "image": "/media/site/home/about/placeholder.jpg",
-    "imageAlt": "[Describe the photo]"
+    "title": "Taught by *Daniel Spicka*",
+    "text": "Daniel Spicka has worked in music and technology for 30 years. He runs Wax Poetic Hi-Fi and TheBayShows.com.  In this course he teaches how to use AI fairly, honestly and safely, with practice on real tasks.  ",
+    "image": "/media/site/home/about/about/image.jpeg",
+    "imageAlt": "Daniel Spicka - Music, Tech, AI"
   },
   "testimonials": [
     {
@@ -35,5 +35,5 @@
       "who": "[First name or a description]"
     }
   ],
-  "closing": "Ready to start? Tell us what you want to learn and we'll point you to the right place."
+  "closing": "Lets build something"
 }
