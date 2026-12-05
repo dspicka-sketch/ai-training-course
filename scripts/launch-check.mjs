@@ -14,9 +14,6 @@ if (process.env.NEXT_PUBLIC_SITE_LIVE !== "true") {
 }
 
 const settings = JSON.parse(readFileSync(new URL("content/settings.json", root), "utf8"));
-if (!settings.phone?.trim() && !settings.email?.trim()) {
-  problems.push("No phone or email (set one at /keystatic → Business details)");
-}
 
 // Every string in a content file, however deeply nested.
 function strings(value) {

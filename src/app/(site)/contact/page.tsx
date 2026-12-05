@@ -2,7 +2,6 @@ import { Accent } from "@/components/Accent";
 import { ContactForm } from "@/components/ContactForm";
 import { MailIcon, PhoneIcon } from "@/components/Icons";
 import { Linked } from "@/components/Linked";
-import { Pending } from "@/components/Pending";
 import { contactPage as p } from "@/lib/content";
 import { site, telHref } from "@/lib/data";
 import { pageMetadata } from "@/lib/seo";
@@ -29,9 +28,7 @@ export default function ContactPage() {
         <p className="lead"><Linked text={p.intro} /></p>
         {site.phone ? (
           <ContactLine href={telHref(site.phone)} icon={<PhoneIcon className="h-5 w-5" />} label="Call or text" value={site.phone} />
-        ) : (
-          <Pending label="phone number" />
-        )}
+        ) : null}
         {site.email && <ContactLine href={`mailto:${site.email}`} icon={<MailIcon className="h-5 w-5" />} label="Email" value={site.email} />}
       </div>
       <div className="rounded-[1.5rem] border border-line bg-white px-5 py-6 md:max-w-[580px] md:flex-[1.15] md:rounded-[1.75rem] md:p-10">

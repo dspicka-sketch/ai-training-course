@@ -1,13 +1,13 @@
 {
   "seo": {
     "title": "About",
-    "description": "Who teaches the AI Training Course and how it is taught."
+    "description": "Who teaches the AI Training Course: Introduction to Ethical AI, and how it is taught."
   },
   "title": "About *the course.*",
   "image": "/media/site/about/placeholder.jpg",
   "imageAlt": "[Describe the photo]",
   "paragraphs": [
-    "[How the course started and who it is for, in two or three sentences.]",
+    "Daniel Spicka has worked in music and technology for 30 years. He runs Wax Poetic Hi-Fi and TheBayShows.com. In this course he teaches how to use AI fairly, honestly and safely, with practice on real tasks.",
     "[How it is taught: format, length and class size, in two or three sentences.] See [what you'll learn](/services)."
   ],
   "closing": "Questions before you sign up? Just ask."

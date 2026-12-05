@@ -20,8 +20,8 @@ export function ContactForm({ thanks }: { thanks: string }) {
       setError("Please add your name.");
       return;
     }
-    if (!String(data.phone || "").trim() && !String(data.email || "").trim()) {
-      setError("Please leave a phone number or an email.");
+    if (!String(data.email || "").trim()) {
+      setError("Please add your email so we can reply.");
       return;
     }
     setError("");
@@ -52,13 +52,9 @@ export function ContactForm({ thanks }: { thanks: string }) {
         <span className={label}>Name</span>
         <input name="name" required maxLength={120} autoComplete="name" className={input} />
       </label>
-      <label className="block">
-        <span className={label}>Phone</span>
-        <input name="phone" type="tel" maxLength={40} autoComplete="tel" className={input} />
-      </label>
-      <label className="block">
+      <label className="block sm:col-span-2">
         <span className={label}>Email</span>
-        <input name="email" type="email" maxLength={200} autoComplete="email" className={input} />
+        <input name="email" type="email" required maxLength={200} autoComplete="email" className={input} />
       </label>
       <label className="block sm:col-span-2">
         <span className={label}>How can we help? <span className="font-normal text-muted">(optional)</span></span>

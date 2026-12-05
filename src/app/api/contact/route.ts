@@ -5,7 +5,7 @@ import { site } from "@/lib/data";
 
 // Contact form → email to EMAIL_STAFF_TO through Resend. Until RESEND_API_KEY,
 // EMAIL_FROM and EMAIL_STAFF_TO are set this returns 503, so the form shows an
-// error (with the phone number) instead of a false "sent".
+// error instead of a false "sent".
 
 const LIMITS = { name: 120, phone: 40, email: 200, message: 3000 };
 function field(body: Record<string, unknown>, key: keyof typeof LIMITS) {
@@ -27,10 +27,9 @@ export async function POST(request: Request) {
   }
 
   const name = field(body, "name");
-  const phone = field(body, "phone");
   const email = field(body, "email");
   const message = field(body, "message");
-  if (!name || (!phone && !email) || (email && !EMAIL_RE.test(email))) {
+  if (!name || !email || !EMAIL_RE.test(email)) {
     return NextResponse.json({ error: "Missing fields" }, { status: 400 });
   }
 
@@ -39,8 +38,7 @@ export async function POST(request: Request) {
 
   const rows: [string, string][] = [
     ["Name", name],
-    ["Phone", phone || "not given"],
-    ["Email", email || "not given"],
+    ["Email", email],
   ];
   const text = [...rows.map(([k, v]) => `${k}: ${v}`), "", message].join("\n");
   const html =
@@ -50,12 +48,12 @@ export async function POST(request: Request) {
 
   const ok = await sendEmail({
     to: config.staff,
-    subject: `${site.name} website: message from ${name}${phone ? ` (${phone})` : ""}`,
+    subject: `${site.name} website: message from ${name}`,
     text,
     html,
-    replyTo: email || undefined,
+    replyTo: email,
     // A double-click or a retry of the same message is sent once.
-    idempotencyKey: createHash("sha256").update(JSON.stringify([name, phone, email, message])).digest("hex"),
+    idempotencyKey: createHash("sha256").update(JSON.stringify([name, email, message])).digest("hex"),
   });
   return ok ? NextResponse.json({ ok: true }) : NextResponse.json({ error: "Send failed" }, { status: 502 });
 }
