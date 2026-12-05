@@ -4,8 +4,8 @@
     "description": "Who teaches the AI Training Course and how it is taught."
   },
   "title": "About *the course.*",
-  "image": "/media/site/about/placeholder.jpg",
-  "imageAlt": "[Describe the photo]",
+  "image": "/media/site/about/image.png",
+  "imageAlt": "Course Outline",
   "paragraphs": [
     "[How the course started and who it is for, in two or three sentences.]",
     "[How it is taught: format, length and class size, in two or three sentences.] See [what you'll learn](/services)."
