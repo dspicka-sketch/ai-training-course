@@ -16,11 +16,11 @@
     },
     {
       "title": "Practise on real tasks",
-      "text": "Work through exercises based on everyday work, not toy examples."
+      "text": "Work through exercises based on everyday situations, not toy examples."
     },
     {
-      "title": "Keep what you learn",
-      "text": "Finish with prompts and routines you can use the next day."
+      "title": "Use AI responsibly",
+      "text": "Leave with simple habits for fairness, privacy and honesty."
     }
   ],
   "about": {
@@ -29,11 +29,6 @@
     "image": "/media/site/home/about/about/image.jpeg",
     "imageAlt": "Daniel Spicka - Music, Tech, AI"
   },
-  "testimonials": [
-    {
-      "quote": "[A short, real quote from a past student.]",
-      "who": "[First name or a description]"
-    }
-  ],
+  "testimonials": [],
   "closing": "Lets build something"
 }

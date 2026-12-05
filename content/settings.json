@@ -1,12 +1,10 @@
 {
   "businessName": "AI Training Course",
-  "tagline": "Practical AI skills, step by step",
-  "description": "A hands-on online course that teaches people to use AI tools with confidence at work, from first prompts to everyday workflows.",
+  "tagline": "An in-person introduction to ethical AI",
+  "description": "An in-person course, hosted at Wax Poetic, that teaches people to use AI fairly, honestly and safely, with hands-on practice.",
   "phone": "",
   "email": "",
   "area": "In person at Wax Poetic",
-  "areasServed": [
-    "Online"
-  ],
-  "footerLine": "Practical AI training for people who want to get real work done."
+  "areasServed": [],
+  "footerLine": "Learn to use AI fairly, honestly and safely."
 }

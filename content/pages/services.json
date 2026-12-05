@@ -1,22 +1,30 @@
 {
   "seo": {
-    "title": "The course",
-    "description": "What the course covers: prompting that works, AI for everyday work, and using AI safely."
+    "title": "What you'll learn",
+    "description": "Five lessons in ethical AI: what it is, bias, privacy, honesty and responsible use. In person, with hands-on practice."
   },
   "title": "What you'll *learn.*",
-  "intro": "Three practical areas, taught with exercises you do yourself. [Get in touch](/contact) to ask about anything else.",
+  "intro": "Five lessons, taught in person with exercises you do yourself. [Get in touch](/contact) to ask about anything else.",
   "items": [
     {
-      "title": "Prompting that works",
-      "text": "How to ask an AI tool for what you want and get a useful answer without endless retries. You practise on your own tasks."
+      "title": "What AI is and isn't",
+      "text": "How AI tools work in plain language, what they are good at, and where they get things wrong."
     },
     {
-      "title": "AI for everyday work",
-      "text": "Writing, research, summaries, spreadsheets and planning, done faster with AI and checked by you."
+      "title": "Bias and fairness",
+      "text": "How AI can treat people unfairly, how to spot it, and what you can do about it."
     },
     {
-      "title": "Using AI safely",
-      "text": "What not to paste into an AI tool, how to check its answers, and when to leave it out."
+      "title": "Privacy and your data",
+      "text": "What not to paste into an AI tool, and how to protect yourself and other people."
+    },
+    {
+      "title": "Honesty: check before you trust",
+      "text": "How to check an AI answer, and when to say that AI helped."
+    },
+    {
+      "title": "Using AI responsibly",
+      "text": "Simple habits for using AI at work and at home that you can start tomorrow."
     }
   ]
 }

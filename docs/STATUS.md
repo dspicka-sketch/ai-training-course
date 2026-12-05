@@ -7,16 +7,18 @@ What is built and verified right now. Update at the end of every working session
 - Live at https://ai-training-course-sigma.vercel.app (hidden from search until NEXT_PUBLIC_SITE_LIVE=true)
 - Keystatic editor at /keystatic commits to this repo through the GitHub App `ai-training-course-editor` (owner saved a home page edit, commit 3d7f764)
 - Course is "Introduction to Ethical AI"; instructor Daniel Spicka (bio on Home and About)
+- Services lists five draft ethics lessons (to develop with the owner)
 - Online sign-up only: no phone number anywhere; contact form asks for name and email (email required)
 
 ## Verification
-- 2026-12-05: `npm run check` passes (typecheck, secret scan, build)
-- Not tested: contact form email delivery (Resend not set up), sign-up flow end to end
+- 2026-12-05: `npm run check` passes (typecheck, secret scan, build); launch-check passes with production env set
+- Not looked at in a browser by Claude: rendered pages
+- Contact form email confirmed working by the owner (sender signup@mail.waxpoetichifi.com)
 
 ## Gaps
-- Contact form email: RESEND_API_KEY, EMAIL_FROM, EMAIL_STAFF_TO not set in Vercel
-- Remaining placeholders: About format paragraph and photo, testimonial; Services and Home copy still describe a general AI course, not ethics
-- Home SEO description says "inperson" (typo; confirm in-person vs online)
+- Price, dates and class size are not on the site (not confirmed); About has no photo yet (add at /keystatic, the page hides the photo slot until then)
+- No testimonials yet (section hidden when empty)
+- Site URL is the Vercel alias ai-training-course-sigma.vercel.app; no custom domain yet
 
 ## Next action
-Owner confirms format, price and dates; set up contact email; reword Services topics for ethics.
+Owner adds an About photo, price and dates, and any real testimonials at /keystatic.
